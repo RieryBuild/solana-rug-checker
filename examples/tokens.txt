@@ -1,0 +1,4 @@
+# BONK: renounced mint and freeze authority, deep liquidity
+DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+# USDC: Circle keeps mint and freeze authority by design, score shows it
+EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
