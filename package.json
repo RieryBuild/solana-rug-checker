@@ -1,0 +1,10 @@
+{
+  "name": "solana-rug-checker",
+  "version": "1.0.0",
+  "description": "Solana rug checker and token safety checker CLI: mint authority, freeze authority, Token-2022 extensions, holder concentration and DEX liquidity before you buy",
+  "main": "src/check.js",
+  "bin": { "solana-rug-checker": "src/cli.js" },
+  "scripts": { "test": "node --test test/check.test.js" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
